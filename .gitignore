@@ -68,3 +68,42 @@ Testing/
 .cache/
 
 /.pio/
+
+# Local AI coding agent directories
+.agent/
+.agents/
+.aider/
+.aider.tags.cache*/
+.amazonq/
+.antigravity/
+.augment/
+.claude/
+.cline/
+.codex/
+.continue/
+.copilot/
+.cursor/
+.gemini/
+.junie/
+.kiro/
+.opencode/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+
+# Local editor and IDE directories
+.eclipse/
+.fleet/
+.history/
+.idea/
+.ipynb_checkpoints/
+.settings/
+.vs/
+.vscode/
+.vscode-test/
+.zed/
+
+# Local Git worktrees
+.worktree
+.worktrees/
